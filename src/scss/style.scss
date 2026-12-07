@@ -1,0 +1,126 @@
+$bg:        #1a1a1c;
+$bg-head:   #232427;
+$bg-series: #1f2c3a;
+$text:      #ffffff;
+$text-dim:  #b5b5b5;
+$accent:    #e5534b;
+$radius:    4px;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: $bg;
+  color: $text;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background: #151517;
+
+  .logo {
+    font-size: 28px;
+    font-weight: bold;
+
+    span {
+      color: $text-dim;
+      font-size: 16px;
+    }
+  }
+
+  .menu {
+    display: flex;
+    gap: 22px;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+
+    a:hover {
+      color: $accent;
+    }
+  }
+
+  .auth {
+    font-size: 13px;
+    border-bottom: 1px dashed $text-dim;
+  }
+}
+
+.block {
+  margin-top: 4px;
+
+  &__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 24px;
+    background: $bg-head;
+
+    h2 {
+      font-size: 18px;
+    }
+
+    a {
+      color: $text-dim;
+      font-size: 13px;
+
+      &:hover {
+        color: $accent;
+      }
+    }
+  }
+
+  &--series {
+    background: $bg-series;
+  }
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 16px;
+  padding: 20px 24px;
+}
+
+.card {
+  a {
+    display: block;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    background: #333;
+    border-radius: $radius;
+  }
+
+  span {
+    display: block;
+    margin-top: 8px;
+    font-size: 13px;
+    text-align: center;
+    color: $text-dim;
+  }
+
+  a:hover span {
+    color: $accent;
+  }
+}
